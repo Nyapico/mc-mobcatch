@@ -1,0 +1,20 @@
+name: mobcatch
+version: 1.2.0
+main: net.domcraft.mobcatch.MobCatchPlugin
+api-version: '1.21'
+description: モブをスポーンエッグにして持ち運べるようにする（馬は HorseMaster の担当 / 他プラグインの機能 NPC は除外）
+softdepend: [Towny, HorseMaster]
+commands:
+  mobcatch:
+    description: 設定を読み直す / 周りの実体の印を調べる
+    usage: /mobcatch  |  /mobcatch check [半径]  |  /mobcatch check <world> <x> <y> <z> [半径]
+permissions:
+  mobcatch.use:
+    description: モブを捕まえられる
+    default: true
+  mobcatch.bypass:
+    description: 飼い主と町の制限を無視できる
+    default: op
+  mobcatch.admin:
+    description: /mobcatch で設定を読み直せる
+    default: op
